@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | AI Health Symptom Checker</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='dark.css') }}">
+</head>
+
+<body>
+
+<div class="theme-button">
+    <button onclick="toggleDarkMode()">🌙</button>
+</div>
+
+<div class="container">
+
+    <h1>AI Health Symptom Checker</h1>
+
+    <p class="subtitle">
+        Login to continue
+    </p>
+
+    <form action="/login" method="POST">
+
+        <input type="email"
+               name="email"
+               placeholder="Enter Email"
+               required>
+
+        <input type="password"
+               name="password"
+               placeholder="Enter Password"
+               required>
+
+        <button type="submit">
+            Login
+        </button>
+
+    </form>
+
+    <p class="bottom-text">
+        New User?
+        <a href="/register">
+            Create Account
+        </a>
+    </p>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

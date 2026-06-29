@@ -1,0 +1,138 @@
+body{
+    margin:0;
+    padding:0;
+    font-family:Arial, sans-serif;
+    background:#f4f6f9;
+}
+
+.container{
+    width:450px;
+    margin:50px auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0px 0px 20px rgba(0,0,0,0.1);
+}
+
+h1{
+    text-align:center;
+    color:#2c3e50;
+}
+
+h2{
+    text-align:center;
+    color:#34495e;
+}
+
+h3{
+    color:#2c3e50;
+}
+
+.subtitle{
+    text-align:center;
+    color:gray;
+    margin-bottom:20px;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #cccccc;
+    border-radius:6px;
+    box-sizing:border-box;
+    font-size:15px;
+}
+
+textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #cccccc;
+    border-radius:6px;
+    box-sizing:border-box;
+    resize:none;
+    font-size:15px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:6px;
+    background:#3498db;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#2980b9;
+}
+
+.bottom-text{
+    text-align:center;
+    margin-top:20px;
+}
+
+.bottom-text a{
+    text-decoration:none;
+    color:#3498db;
+}
+
+.bottom-text a:hover{
+    text-decoration:underline;
+}
+
+.theme-button{
+    text-align:right;
+    padding:20px;
+}
+
+.theme-button button{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    font-size:18px;
+}
+
+.card{
+    display:block;
+    text-align:center;
+    text-decoration:none;
+    background:#ecf0f1;
+    padding:20px;
+    margin:15px 0;
+    border-radius:10px;
+    color:#2c3e50;
+    font-size:18px;
+}
+
+.card:hover{
+    background:#d6eaf8;
+}
+
+.back-btn{
+    text-decoration:none;
+    color:#3498db;
+    font-weight:bold;
+}
+
+.symptom-box{
+    height:250px;
+    overflow-y:auto;
+    border:1px solid #cccccc;
+    border-radius:8px;
+    padding:15px;
+    background:#f8f9fa;
+    margin-top:20px;
+}
+
+.result-box{
+    text-align:center;
+    padding:20px;
+    background:#d4edda;
+    border-radius:10px;
+    color:#155724;
+    font-size:22px;
+}

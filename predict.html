@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Disease Prediction</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='dark.css') }}">
+</head>
+
+<body>
+
+<div class="theme-button">
+    <button onclick="toggleDarkMode()">🌙</button>
+</div>
+
+<div class="container">
+
+    <h1>Disease Prediction</h1>
+
+    <p class="subtitle">
+        Enter symptoms separated by commas
+    </p>
+
+    <form action="/predict" method="POST">
+
+        <textarea
+            name="symptoms"
+            rows="5"
+            placeholder="itching, skin_rash, chills"
+            required>
+        </textarea>
+
+        <button type="submit">
+            Predict Disease
+        </button>
+
+    </form>
+
+    <h3>Available Symptoms</h3>
+
+    <div class="symptom-box">
+
+        {% for symptom in symptoms %}
+            {{ symptom }} <br>
+        {% endfor %}
+
+    </div>
+
+    <br>
+
+    <a href="/dashboard">
+        Back to Dashboard
+    </a>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

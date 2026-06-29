@@ -1,0 +1,41 @@
+.dark-mode{
+    background:#121212;
+    color:white;
+}
+
+.dark-mode .container{
+    background:#1f1f1f;
+    color:white;
+}
+
+.dark-mode input,
+.dark-mode textarea{
+    background:#2c2c2c;
+    color:white;
+    border:1px solid #555;
+}
+
+.dark-mode button{
+    background:#27ae60;
+}
+
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3{
+    color:white;
+}
+
+.dark-mode .card{
+    background:#2c2c2c;
+    color:white;
+}
+
+.dark-mode .symptom-box{
+    background:#2c2c2c;
+    color:white;
+}
+
+.dark-mode .result-box{
+    background:#14532d;
+    color:white;
+}
